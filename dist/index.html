@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APP Consulting PRD</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="hero">
+        <p class="eyebrow">APP Consulting</p>
+        <h1>Product Requirement Document</h1>
+        <p class="subtitle">
+          Plateforme de recruiting & business intelligence pour la consultance — version fondatrice.
+        </p>
+      </header>
+      <main class="layout">
+        <aside class="toc" aria-label="Table des matières">
+          <div class="toc-card">
+<h2 class="toc-title">Table des matières</h2>
+<a class="toc-item" href="#0-mtadonnes">0. Métadonnées</a>
+<a class="toc-item" href="#1-rsum-excutif">1. Résumé exécutif</a>
+<a class="toc-item" href="#2-problme-opportunit">2. Problème &amp; opportunité</a>
+<a class="toc-item toc-item--nested" href="#21-constat-terrain-consultance">2.1 Constat terrain (consultance)</a>
+<a class="toc-item toc-item--nested" href="#22-problmes-cls">2.2 Problèmes clés</a>
+<a class="toc-item" href="#3-objectifs-du-produit">3. Objectifs du produit</a>
+<a class="toc-item toc-item--nested" href="#31-objectif-principal">3.1 Objectif principal</a>
+<a class="toc-item toc-item--nested" href="#32-objectifs-secondaires">3.2 Objectifs secondaires</a>
+<a class="toc-item" href="#4-principes-produit-non-ngociables">4. Principes produit (non négociables)</a>
+<a class="toc-item" href="#5-utilisateurs-rles">5. Utilisateurs &amp; rôles</a>
+<a class="toc-item toc-item--nested" href="#51-business-manager-bm">5.1 Business Manager (BM)</a>
+<a class="toc-item toc-item--nested" href="#52-recruteur">5.2 Recruteur</a>
+<a class="toc-item toc-item--nested" href="#53-direction">5.3 Direction</a>
+<a class="toc-item toc-item--nested" href="#54-gouvernance">5.4 Gouvernance</a>
+<a class="toc-item" href="#6-objets-mtier-vue-synthtique">6. Objets métier (vue synthétique)</a>
+<a class="toc-item" href="#7-le-besoin-objet-central-end-to-end">7. Le Besoin — objet central end-to-end</a>
+<a class="toc-item toc-item--nested" href="#71-cration-du-besoin">7.1 Création du besoin</a>
+<a class="toc-item toc-item--nested" href="#72-besoin-qualifi-champs-requis">7.2 Besoin qualifié (champs requis)</a>
+<a class="toc-item toc-item--nested" href="#73-assignation">7.3 Assignation</a>
+<a class="toc-item toc-item--nested" href="#74-pipeline-business-du-besoin">7.4 Pipeline business du besoin</a>
+<a class="toc-item toc-item--nested" href="#75-journal-quotidien-du-besoin">7.5 Journal quotidien du besoin</a>
+<a class="toc-item" href="#8-excution-des-actions-dans-lapp-anti-reporting">8. Exécution des actions dans l’app (anti-reporting)</a>
+<a class="toc-item toc-item--nested" href="#81-emails-clients">8.1 Emails clients</a>
+<a class="toc-item toc-item--nested" href="#82-emails-candidats">8.2 Emails candidats</a>
+<a class="toc-item toc-item--nested" href="#83-templates">8.3 Templates</a>
+<a class="toc-item" href="#9-candidats-mmoire-organisationnelle">9. Candidats &amp; mémoire organisationnelle</a>
+<a class="toc-item toc-item--nested" href="#91-signal-candidat">9.1 Signal candidat</a>
+<a class="toc-item toc-item--nested" href="#92-rutilisation">9.2 Réutilisation</a>
+<a class="toc-item" href="#10-recommandations-intelligence-contextuelle-pilier-cl">10. Recommandations &amp; intelligence contextuelle (Pilier clé)</a>
+<a class="toc-item toc-item--nested" href="#101-principe">10.1 Principe</a>
+<a class="toc-item toc-item--nested" href="#102-sources-de-donnes">10.2 Sources de données</a>
+<a class="toc-item toc-item--nested" href="#103-cas-dusage">10.3 Cas d’usage</a>
+<a class="toc-item toc-item--nested" href="#104-explicabilit">10.4 Explicabilité</a>
+<a class="toc-item" href="#11-clients-relation-business">11. Clients &amp; relation business</a>
+<a class="toc-item toc-item--nested" href="#111-fiche-client-360">11.1 Fiche client 360°</a>
+<a class="toc-item toc-item--nested" href="#112-interactions-client">11.2 Interactions client</a>
+<a class="toc-item toc-item--nested" href="#113-organigramme-client">11.3 Organigramme client</a>
+<a class="toc-item" href="#12-interviews-valuation">12. Interviews &amp; évaluation</a>
+<a class="toc-item" href="#13-reporting-dashboards">13. Reporting &amp; dashboards</a>
+<a class="toc-item toc-item--nested" href="#131-reporting-automatique">13.1 Reporting automatique</a>
+<a class="toc-item toc-item--nested" href="#132-dashboards-direction">13.2 Dashboards direction</a>
+<a class="toc-item" href="#14-rgpd-conformit">14. RGPD &amp; conformité</a>
+<a class="toc-item toc-item--nested" href="#141-consentement">14.1 Consentement</a>
+<a class="toc-item toc-item--nested" href="#142-conservation">14.2 Conservation</a>
+<a class="toc-item" href="#15-audit-scurit">15. Audit &amp; sécurité</a>
+<a class="toc-item" href="#16-hors-primtre-assum">16. Hors périmètre assumé</a>
+<a class="toc-item" href="#17-kpis-produit">17. KPIs produit</a>
+<a class="toc-item" href="#18-vision-long-terme">18. Vision long terme</a>
+<a class="toc-item" href="#19-definition-of-done-produit">19. Definition of Done (produit)</a>
+<a class="toc-item" href="#1-vue-macro-architecture-en-couches">1) Vue macro : architecture en couches</a>
+<a class="toc-item" href="#2-domaines-bounded-contexts-et-responsabilits">2) Domaines (bounded contexts) et responsabilités</a>
+<a class="toc-item toc-item--nested" href="#21-besoins-need-management-context">2.1 Besoins (Need Management Context)</a>
+<a class="toc-item toc-item--nested" href="#22-pipeline-business-placement-process-context">2.2 Pipeline Business (Placement Process Context)</a>
+<a class="toc-item toc-item--nested" href="#23-candidats-mmoire-talent-memory-context">2.3 Candidats &amp; Mémoire (Talent Memory Context)</a>
+<a class="toc-item toc-item--nested" href="#24-sourcing-diffusion-sourcing-context">2.4 Sourcing &amp; Diffusion (Sourcing Context)</a>
+<a class="toc-item toc-item--nested" href="#25-client-relation-client-relationship-context">2.5 Client &amp; Relation (Client Relationship Context)</a>
+<a class="toc-item toc-item--nested" href="#26-actions-communication-action-execution-context">2.6 Actions &amp; Communication (Action Execution Context)</a>
+<a class="toc-item toc-item--nested" href="#27-interviews-valuation-evaluation-context">2.7 Interviews &amp; Évaluation (Evaluation Context)</a>
+<a class="toc-item toc-item--nested" href="#28-consentement-rgpd-compliance-context">2.8 Consentement &amp; RGPD (Compliance Context)</a>
+<a class="toc-item toc-item--nested" href="#29-reporting-analytics-insights-context">2.9 Reporting &amp; Analytics (Insights Context)</a>
+<a class="toc-item toc-item--nested" href="#210-recommandations-intelligence-recommendation-context">2.10 Recommandations &amp; Intelligence (Recommendation Context)</a>
+<a class="toc-item" href="#3-modle-de-donnes-logique-relations-majeures">3) Modèle de données logique (relations majeures)</a>
+<a class="toc-item" href="#4-architecture-vnementielle-cl-de-ton-zro-reporting">4) Architecture événementielle (clé de ton “zéro reporting”)</a>
+<a class="toc-item toc-item--nested" href="#41-event-store-journal-de-vrit">4.1 Event Store = “journal de vérité”</a>
+<a class="toc-item toc-item--nested" href="#42-utilisation-des-vnements">4.2 Utilisation des événements</a>
+<a class="toc-item" href="#5-gouvernance-permissions-logique-daccs">5) Gouvernance &amp; permissions (logique d’accès)</a>
+<a class="toc-item toc-item--nested" href="#51-rbac-abac-lger">5.1 RBAC + ABAC léger</a>
+<a class="toc-item toc-item--nested" href="#52-matrice-de-permissions-logique">5.2 Matrice de permissions (logique)</a>
+<a class="toc-item toc-item--nested" href="#53-exceptions">5.3 Exceptions</a>
+<a class="toc-item" href="#6-orchestration-automations-n8n-logique">6) Orchestration &amp; automations (n8n) — logique</a>
+<a class="toc-item toc-item--nested" href="#61-dclencheurs-exemples">6.1 Déclencheurs (exemples)</a>
+<a class="toc-item toc-item--nested" href="#62-sorties-exemples">6.2 Sorties (exemples)</a>
+<a class="toc-item" href="#7-documents-pices-jointes-logique">7) Documents &amp; pièces jointes (logique)</a>
+<a class="toc-item" href="#8-recommandations-logique-interne-sans-bote-noire">8) Recommandations (logique interne, sans boîte noire)</a>
+<a class="toc-item toc-item--nested" href="#81-entres">8.1 Entrées</a>
+<a class="toc-item toc-item--nested" href="#82-sorties">8.2 Sorties</a>
+<a class="toc-item toc-item--nested" href="#83-gouvernance-reco">8.3 Gouvernance reco</a>
+<a class="toc-item" href="#9-flux-end-to-end-du-besoin-au-start-vue-logique">9) Flux end-to-end (du besoin au start) — vue logique</a>
+<a class="toc-item" href="#10-points-de-vigilance-pour-solidifier-larchitecture">10) Points de vigilance (pour solidifier l’architecture)</a>
+</div>
+        </aside>
+        <article class="content">
+          <h1 id="app-consulting">APP consulting</h1>
+<p>PRODUCT REQUIREMENT DOCUMENT (PRD) Version complète – Vision fondatrice</p>
+<h2 id="0-mtadonnes">0. Métadonnées</h2>
+<ul>
+<li>Nom de travail : Recruiting &amp; Business Intelligence Platform for Consulting Firms</li>
+<li>Type de produit : B2B SaaS – Consultance / Staffing / Business Management</li>
+<li>Objectif du document : Définir le comportement fonctionnel, organisationnel et décisionnel du produit dans sa version cible.</li>
+</ul>
+<h2 id="1-rsum-excutif">1. Résumé exécutif</h2>
+<p>La plateforme est un système de pilotage, d’exécution et d’intelligence du recrutement orienté business, destiné aux boîtes de consultance. Elle permet de gérer l’intégralité du cycle business d’un besoin — de sa réception jusqu’au démarrage du consultant chez le client — sans outils externes, en garantissant :</p>
+<ul>
+<li>exécution réelle des actions dans l’app (emails, envois de CV, assignations)</li>
+<li>traçabilité complète</li>
+<li>reporting automatique</li>
+<li>capitalisation de la mémoire candidats</li>
+<li>continuité de la relation client</li>
+<li>recommandations intelligentes basées sur l’historique réel</li>
+<p>La plateforme ne remplace pas les humains. Elle augmente la qualité et la vitesse des décisions humaines.</p>
+</ul>
+<h2 id="2-problme-opportunit">2. Problème &amp; opportunité</h2>
+<h3 id="21-constat-terrain-consultance">2.1 Constat terrain (consultance)</h3>
+<ul>
+<li>Le recrutement est tiré par le business client</li>
+<li>Les Business Managers :</li>
+<ul>
+<li>créent les besoins</li>
+<li>pilotent la relation client</li>
+<li>envoient les candidats</li>
+<li>rendent compte à la direction</li>
+</ul>
+<li>Les outils actuels sont fragmentés :</li>
+<ul>
+<li>LinkedIn / job boards</li>
+<li>ATS</li>
+<li>CRM</li>
+<li>Excel</li>
+<li>emails</li>
+<p>Résultat :</p>
+</ul>
+<li>tâches répétitives</li>
+<li>reporting manuel</li>
+<li>perte d’information</li>
+<li>faible réutilisation des candidats</li>
+<li>dépendance aux individus</li>
+</ul>
+<h3 id="22-problmes-cls">2.2 Problèmes clés</h3>
+<ul>
+<li>aucune vue globale fiable des besoins</li>
+<li>pipeline business géré à la main</li>
+<li>perte de mémoire candidats et client</li>
+<li>onboarding BM coûteux</li>
+<li>décisions peu documentées</li>
+<li>dépendance excessive à LinkedIn</li>
+<li>risque RGPD</li>
+</ul>
+<h2 id="3-objectifs-du-produit">3. Objectifs du produit</h2>
+<h3 id="31-objectif-principal">3.1 Objectif principal</h3>
+<p>Permettre aux boîtes de consultance d’exécuter et piloter l’intégralité du cycle Besoin → Placement, dans un seul outil, avec traçabilité et intelligence cumulative.</p>
+<h3 id="32-objectifs-secondaires">3.2 Objectifs secondaires</h3>
+<ul>
+<li>réduire le reposting manuel</li>
+<li>supprimer le reporting manuel</li>
+<li>accélérer le time-to-placement</li>
+<li>améliorer la qualité des décisions</li>
+<li>capitaliser sur l’intelligence collective</li>
+<li>sécuriser la conformité RGPD</li>
+<li>créer un avantage cumulatif (data moat)</li>
+</ul>
+<h2 id="4-principes-produit-non-ngociables">4. Principes produit (non négociables)</h2>
+<p>1. Le Besoin est l’objet racine 2. Tout le business process peut être exécuté dans l’app 3. Chaque action = une donnée = du reporting 4. Le produit s’adapte à l’organisation 5. La mémoire humaine est un actif 6. Transparence interne par défaut 7. RGPD by design 8. Aide à la décision, jamais décision automatique 9. Recommandations explicables, jamais opaques</p>
+<h2 id="5-utilisateurs-rles">5. Utilisateurs &amp; rôles</h2>
+<h3 id="51-business-manager-bm">5.1 Business Manager (BM)</h3>
+<ul>
+<li>crée et qualifie les besoins</li>
+<li>gère la relation client</li>
+<li>priorise</li>
+<li>envoie des candidats</li>
+<li>pilote le pipeline business</li>
+<li>documente décisions et feedbacks</li>
+</ul>
+<h3 id="52-recruteur">5.2 Recruteur</h3>
+<ul>
+<li>sourcer</li>
+<li>publier des annonces</li>
+<li>contacter des candidats</li>
+<li>gérer pipeline candidats</li>
+<li>documenter interviews</li>
+</ul>
+<h3 id="53-direction">5.3 Direction</h3>
+<ul>
+<li>visibilité globale</li>
+<li>arbitrage</li>
+<li>dashboards</li>
+<li>gouvernance</li>
+</ul>
+<h3 id="54-gouvernance">5.4 Gouvernance</h3>
+<ul>
+<li>rôles standards (BM, recruteur, direction)</li>
+<li>permissions configurables à la création utilisateur</li>
+<li>visibilité paramétrable par organisation</li>
+</ul>
+<h2 id="6-objets-mtier-vue-synthtique">6. Objets métier (vue synthétique)</h2>
+<ul>
+<li>Organisation</li>
+<li>Utilisateur</li>
+<li>Client</li>
+<li>Contact Client</li>
+<li>Besoin (objet racine)</li>
+<li>Candidat (signal)</li>
+<li>Candidat-dans-un-Besoin (pipeline business)</li>
+<li>Interaction Client</li>
+<li>Email / Action</li>
+<li>Interview</li>
+<li>Décision</li>
+<li>Diffusion</li>
+<li>AuditLog</li>
+</ul>
+<h2 id="7-le-besoin-objet-central-end-to-end">7. Le Besoin — objet central end-to-end</h2>
+<h3 id="71-cration-du-besoin">7.1 Création du besoin</h3>
+<p>Modes :</p>
+<ul>
+<li>création manuelle</li>
+<li>upload de Job Description (PDF)</li>
+<li>duplication</li>
+<p>À l’upload :</p>
+<li>extraction automatique :</li>
+<ul>
+<li>rôle</li>
+<li>séniorité</li>
+<li>outils</li>
+<li>langues</li>
+</ul>
+<li>pré-remplissage de la fiche besoin</li>
+</ul>
+<h3 id="72-besoin-qualifi-champs-requis">7.2 Besoin qualifié (champs requis)</h3>
+<p>Un besoin est considéré comme qualifié uniquement si :</p>
+<ul>
+<li>budget / rate</li>
+<li>starting date</li>
+<li>séniorité</li>
+<li>langue(s)</li>
+<li>outils / stack</li>
+<li>client</li>
+<li>owner BM</li>
+<p>Sans cela :</p>
+<li>impossible de passer en statut “Validé”</li>
+</ul>
+<h3 id="73-assignation">7.3 Assignation</h3>
+<ul>
+<li>le BM assigne un ou plusieurs recruteurs</li>
+<li>les recruteurs peuvent accepter/refuser (selon règles org)</li>
+<li>historique conservé</li>
+</ul>
+<h3 id="74-pipeline-business-du-besoin">7.4 Pipeline business du besoin</h3>
+<p>Le besoin contient un pipeline business de placement, paramétrable ou standard. Stages recommandés 1. Candidats potentiels 2. Contactés 3. À envoyer au client 4. Envoyés 5. En attente réponse client 6. Qualification client planifiée 7. Qualifié par le client 8. Feu vert client 9. Démarré chez le client 10. Lost / Stand-by (avec raison) UX</p>
+<ul>
+<li>vue Kanban</li>
+<li>drag &amp; drop</li>
+<li>chaque transition :</li>
+<ul>
+<li>est horodatée</li>
+<li>peut déclencher des automatisations</li>
+<li>peut exiger des champs obligatoires</li>
+</ul>
+</ul>
+<h3 id="75-journal-quotidien-du-besoin">7.5 Journal quotidien du besoin</h3>
+<ul>
+<li>notes datées</li>
+<li>prix proposés</li>
+<li>feedbacks client</li>
+<li>décisions intermédiaires</li>
+<li>prochaines actions</li>
+</ul>
+<h2 id="8-excution-des-actions-dans-lapp-anti-reporting">8. Exécution des actions dans l’app (anti-reporting)</h2>
+<h3 id="81-emails-clients">8.1 Emails clients</h3>
+<p>Depuis un besoin :</p>
+<ul>
+<li>envoyer un email au client</li>
+<li>choisir un template</li>
+<li>joindre automatiquement :</li>
+<ul>
+<li>CV candidat</li>
+<li>fiche profil</li>
+</ul>
+<li>variables dynamiques</li>
+<p>Chaque email :</p>
+<li>est envoyé depuis l’app</li>
+<li>est loggé</li>
+<li>est lié au besoin, client et candidat(s)</li>
+</ul>
+<h3 id="82-emails-candidats">8.2 Emails candidats</h3>
+<ul>
+<li>contact depuis l’app (si canal supporté)</li>
+<li>sinon logging manuel obligatoire</li>
+</ul>
+<h3 id="83-templates">8.3 Templates</h3>
+<ul>
+<li>templates par organisation</li>
+<li>templates :</li>
+<ul>
+<li>envoi candidat</li>
+<li>relance client</li>
+<li>demande consentement RGPD</li>
+</ul>
+<li>variables dynamiques</li>
+</ul>
+<h2 id="9-candidats-mmoire-organisationnelle">9. Candidats &amp; mémoire organisationnelle</h2>
+<h3 id="91-signal-candidat">9.1 Signal candidat</h3>
+<ul>
+<li>identité minimale</li>
+<li>source</li>
+<li>tags</li>
+<li>consentement RGPD</li>
+<li>historique interactions</li>
+<li>notes</li>
+</ul>
+<h3 id="92-rutilisation">9.2 Réutilisation</h3>
+<ul>
+<li>un candidat peut être lié à plusieurs besoins</li>
+<li>historique visible</li>
+<li>alertes doublons</li>
+<li>mémoire collective transverse</li>
+</ul>
+<h2 id="10-recommandations-intelligence-contextuelle-pilier-cl">10. Recommandations &amp; intelligence contextuelle (Pilier clé)</h2>
+<h3 id="101-principe">10.1 Principe</h3>
+<p>La plateforme exploite les données produites par l’activité réelle pour recommander intelligemment, sans jamais décider.</p>
+<h3 id="102-sources-de-donnes">10.2 Sources de données</h3>
+<ul>
+<li>besoins passés similaires</li>
+<li>candidats évalués (par soi ou autres BMs)</li>
+<li>feedbacks d’entretien</li>
+<li>décisions passées</li>
+<li>préférences clients</li>
+<li>résultats historiques (start, refus, lost)</li>
+</ul>
+<h3 id="103-cas-dusage">10.3 Cas d’usage</h3>
+<p>A. À la création d’un besoin</p>
+<ul>
+<li>candidats recommandés automatiquement</li>
+<li>avec justification explicite :</li>
+<ul>
+<li>“déjà évalué par X”</li>
+<li>“validé pour besoin similaire”</li>
+<li>“accepté par client comparable”</li>
+</ul>
+</ul>
+<p>B. Dans le sourcing</p>
+<ul>
+<li>candidats internes affichés avant sourcing externe</li>
+</ul>
+<p>C. Inter-BM</p>
+<ul>
+<li>visibilité des évaluations croisées</li>
+<li>désilotage de l’intelligence humaine</li>
+</ul>
+<p>D. Côté client</p>
+<ul>
+<li>profils historiquement compatibles</li>
+<li>alertes sur profils déjà refusés</li>
+</ul>
+<h3 id="104-explicabilit">10.4 Explicabilité</h3>
+<p>Chaque recommandation affiche :</p>
+<ul>
+<li>critères utilisés</li>
+<li>niveau de confiance</li>
+<li>historique associé</li>
+<p>Aucune boîte noire.</p>
+</ul>
+<h2 id="11-clients-relation-business">11. Clients &amp; relation business</h2>
+<h3 id="111-fiche-client-360">11.1 Fiche client 360°</h3>
+<ul>
+<li>infos générales</li>
+<li>besoins passés &amp; actifs</li>
+<li>candidats proposés</li>
+<li>performances</li>
+<li>maturité relationnelle</li>
+</ul>
+<h3 id="112-interactions-client">11.2 Interactions client</h3>
+<ul>
+<li>calls</li>
+<li>meetings</li>
+<li>emails clés</li>
+<li>décisions</li>
+<li>incidents</li>
+<p>Tout est :</p>
+<li>daté</li>
+<li>catégorisé</li>
+<li>historisé</li>
+</ul>
+<h3 id="113-organigramme-client">11.3 Organigramme client</h3>
+<ul>
+<li>décideurs</li>
+<li>relais</li>
+<li>opérationnels</li>
+<li>relations hiérarchiques</li>
+</ul>
+<h2 id="12-interviews-valuation">12. Interviews &amp; évaluation</h2>
+<ul>
+<li>grilles structurées</li>
+<li>recommandations synthétiques</li>
+<li>transcription si consentement</li>
+<li>standardisation via prompt</li>
+</ul>
+<h2 id="13-reporting-dashboards">13. Reporting &amp; dashboards</h2>
+<h3 id="131-reporting-automatique">13.1 Reporting automatique</h3>
+<p>Calculé à partir des actions réelles :</p>
+<ul>
+<li>time-to-first-send</li>
+<li>taux conversion par étape</li>
+<li>performance BM / recruteur</li>
+<li>performance client</li>
+<li>taux réutilisation candidats</li>
+</ul>
+<h3 id="132-dashboards-direction">13.2 Dashboards direction</h3>
+<ul>
+<li>vision globale</li>
+<li>arbitrages</li>
+<li>goulots</li>
+<li>zéro PowerPoint</li>
+</ul>
+<h2 id="14-rgpd-conformit">14. RGPD &amp; conformité</h2>
+<h3 id="141-consentement">14.1 Consentement</h3>
+<ul>
+<li>statut par candidat</li>
+<li>email automatique</li>
+<li>preuve conservée</li>
+</ul>
+<h3 id="142-conservation">14.2 Conservation</h3>
+<ul>
+<li>durée configurable</li>
+<li>purge / anonymisation</li>
+<li>droit à l’oubli</li>
+</ul>
+<h2 id="15-audit-scurit">15. Audit &amp; sécurité</h2>
+<ul>
+<li>audit trail complet</li>
+<li>RBAC</li>
+<li>logs immuables</li>
+<li>conformité enterprise</li>
+</ul>
+<h2 id="16-hors-primtre-assum">16. Hors périmètre assumé</h2>
+<ul>
+<li>ATS RH corporate</li>
+<li>paie</li>
+<li>contrats RH</li>
+<li>scoring décisionnel automatique</li>
+</ul>
+<h2 id="17-kpis-produit">17. KPIs produit</h2>
+<ul>
+<li>adoption BM</li>
+<li>taux utilisation recommandations</li>
+<li>réduction sourcing externe</li>
+<li>taux réutilisation candidats</li>
+<li>placements / BM</li>
+<li>satisfaction direction</li>
+</ul>
+<h2 id="18-vision-long-terme">18. Vision long terme</h2>
+<p>Une plateforme qui apprend de chaque action, valorise l’intelligence collective et devient un actif stratégique irremplaçable pour la consultance.</p>
+<h2 id="19-definition-of-done-produit">19. Definition of Done (produit)</h2>
+<ul>
+<li>un besoin peut être géré sans Excel ni PowerPoint</li>
+<li>le reporting est automatique</li>
+<li>les recommandations sont utiles et explicables</li>
+<li>un nouveau BM comprend un client en &lt; 30 minutes</li>
+<li>RGPD respecté de bout en bout</li>
+</ul>
+<hr />
+<h1 id="architecture-excution">Architecture &amp; exécution</h1>
+<h2 id="1-vue-macro-architecture-en-couches">1) Vue macro : architecture en couches</h2>
+<p>Couche A — Expérience utilisateur (Presentation Layer)</p>
+<ul>
+<li>Web app (BM / recruteur / direction)</li>
+<li>Vues principales : Cockpit, Besoins, Pipeline, Sourcing, Clients, Candidats, Reporting, Admin</li>
+<li>Patterns UX : Table + filtres, Kanban drag&amp;drop, timelines, vues 360°.</li>
+<p>Couche B — Domaine métier (Domain Layer) Ensemble des “domain services” qui encodent les règles du métier consultance :</p>
+<li>Besoin &amp; qualification</li>
+<li>Pipeline business (placement)</li>
+<li>Client &amp; relation business</li>
+<li>Candidat (signal) &amp; mémoire</li>
+<li>Actions (emails, envois, notes) &amp; traçabilité</li>
+<li>Consentement &amp; RGPD</li>
+<li>Recommandations &amp; similarité</li>
+<li>Reporting &amp; KPIs</li>
+<p>Couche C — Orchestration &amp; Automations (Workflow Layer)</p>
+<li>Moteur d’automations (ex : n8n) piloté par événements</li>
+<li>Triggers : transitions pipeline, délais dépassés, consentement manquant, assignation, emails envoyés</li>
+<li>Actions : relances, tâches, notifications, demandes de consentement, synchronisations externes.</li>
+<p>Couche D — Données (Data Layer)</p>
+<li>Base transactionnelle (objets métier)</li>
+<li>Stockage documents (JD PDF, CV, transcripts)</li>
+<li>Event store / journal d’audit (source de vérité pour reporting)</li>
+<li>Entrepôt analytique (optionnel mais recommandé) pour agrégations.</li>
+<p>Couche E — Intelligence (Recommendation &amp; Insights Layer)</p>
+<li>Moteur de recommandation basé sur la mémoire organisationnelle</li>
+<li>“Explainability” intégrée (raisons affichées)</li>
+<li>Score de similarité besoin↔candidat, client↔profil, besoin↔besoin.</li>
+</ul>
+<h2 id="2-domaines-bounded-contexts-et-responsabilits">2) Domaines (bounded contexts) et responsabilités</h2>
+<h3 id="21-besoins-need-management-context">2.1 Besoins (Need Management Context)</h3>
+<p>Responsabilité : gérer le besoin business de bout en bout.</p>
+<ul>
+<li>Création (manuel / upload JD / duplication)</li>
+<li>Qualification (champs requis, règles de validation)</li>
+<li>Assignation recruteur(s)</li>
+<li>Statut macro du besoin (draft/qualifié/en cours/clos/lost/gelé)</li>
+<li>Notes &amp; logbook du besoin</li>
+<li>Lien client, contacts client, opportunité (si tu l’ajoutes plus tard).</li>
+<p>Objets clés :</p>
+<li>Besoin</li>
+<li>BesoinQualification (ou champs sur Besoin)</li>
+<li>AssignationBesoin</li>
+<li>NoteBesoin</li>
+<li>DecisionBesoin</li>
+</ul>
+<h3 id="22-pipeline-business-placement-process-context">2.2 Pipeline Business (Placement Process Context)</h3>
+<p>Responsabilité : exécuter le process “candidat → envoyé → validé → démarrage”.</p>
+<ul>
+<li>Pipeline Kanban par besoin</li>
+<li>Transitions avec règles &amp; champs obligatoires</li>
+<li>Dates (sent_at, qualified_at, greenlight_at, start_at…)</li>
+<li>Prix/rate proposé et historisé</li>
+<li>Raisons de perte (lost reasons)</li>
+<p>Objet clé :</p>
+<li>CandidateInNeed (ou PlacementCandidate) = l’objet de liaison Besoin↔Candidat avec statut pipeline + données business</li>
+</ul>
+<h3 id="23-candidats-mmoire-talent-memory-context">2.3 Candidats &amp; Mémoire (Talent Memory Context)</h3>
+<p>Responsabilité : stocker “signals” candidats + capitalisation interne.</p>
+<ul>
+<li>Candidat (signal) : identité minimale + tags + sources</li>
+<li>Notes (qualification, feedback, recommandation)</li>
+<li>Historique d’interactions</li>
+<li>Réutilisation inter-besoins (multi-link)</li>
+<li>Déduplication (même email, même linkedin url, etc.)</li>
+<p>Objets clés :</p>
+<li>Candidat</li>
+<li>NoteCandidat</li>
+<li>InteractionCandidat (contact / relance / réponse)</li>
+<li>CandidateMerge / DuplicateResolution (si nécessaire)</li>
+</ul>
+<h3 id="24-sourcing-diffusion-sourcing-context">2.4 Sourcing &amp; Diffusion (Sourcing Context)</h3>
+<p>Responsabilité : sourcing multi-plateformes + diffusion d’offres.</p>
+<ul>
+<li>Recherche interne (mémoire) + externe (plateformes)</li>
+<li>Import de profils externes (en “signal candidat”)</li>
+<li>Publication d’offre (Job posting)</li>
+<li>Traçabilité des canaux</li>
+<p>Objets clés :</p>
+<li>Diffusion</li>
+<li>SourceProfile (profil externe non encore internalisé – optionnel)</li>
+<li>SourcingQuery (historique des recherches – optionnel)</li>
+</ul>
+<h3 id="25-client-relation-client-relationship-context">2.5 Client &amp; Relation (Client Relationship Context)</h3>
+<p>Responsabilité : conserver la “mémoire business” du client.</p>
+<ul>
+<li>Fiche client 360°</li>
+<li>Interactions client (calls, meetings, emails clés, incidents)</li>
+<li>Indicateur d’intimité relationnelle (qualitatif)</li>
+<li>Organigramme client (contacts + liens)</li>
+<li>Historique de besoins et placements</li>
+<p>Objets clés :</p>
+<li>Client</li>
+<li>ContactClient</li>
+<li>InteractionClient</li>
+<li>OrgChartNode / OrgChartEdge (ou structure équivalente)</li>
+<li>ClientPreference (implicite/explicite)</li>
+</ul>
+<h3 id="26-actions-communication-action-execution-context">2.6 Actions &amp; Communication (Action Execution Context)</h3>
+<p>Responsabilité : faire “dans l’app” ce qui crée la donnée (anti-reporting).</p>
+<ul>
+<li>Emails au client depuis le besoin (templates + pièces jointes)</li>
+<li>Emails/messages candidats (si supportés) + logging</li>
+<li>Attachements automatiques (CV, fiche profil)</li>
+<li>Templates organisationnels</li>
+<li>Statut envoi (sent/failed/draft)</li>
+<li>Historisation complète</li>
+<p>Objets clés :</p>
+<li>Message (email/message)</li>
+<li>Template</li>
+<li>AttachmentLink (référence doc)</li>
+<li>OutboundDeliveryLog</li>
+</ul>
+<h3 id="27-interviews-valuation-evaluation-context">2.7 Interviews &amp; Évaluation (Evaluation Context)</h3>
+<p>Responsabilité : structurer les entretiens et capitaliser.</p>
+<ul>
+<li>Interview (notes structurées)</li>
+<li>Transcript (si consentement)</li>
+<li>Résumé standardisé via prompt (option “insights”)</li>
+<li>Recommandation finale</li>
+<p>Objets clés :</p>
+<li>Interview</li>
+<li>Transcript</li>
+<li>InterviewSummary</li>
+</ul>
+<h3 id="28-consentement-rgpd-compliance-context">2.8 Consentement &amp; RGPD (Compliance Context)</h3>
+<p>Responsabilité : s’assurer que chaque usage de donnée perso est conforme.</p>
+<ul>
+<li>Statut consentement (not requested / requested / granted / denied / expired)</li>
+<li>Preuve (timestamp, template version, destinataire)</li>
+<li>Durées de conservation / purge / anonymisation</li>
+<li>Droit à l’oubli (suppression)</li>
+<li>Politiques par organisation (bloquer certaines actions si pas de consentement)</li>
+<p>Objets clés :</p>
+<li>ConsentRecord</li>
+<li>DataRetentionPolicy</li>
+<li>ErasureRequest</li>
+<li>ComplianceEvent</li>
+</ul>
+<h3 id="29-reporting-analytics-insights-context">2.9 Reporting &amp; Analytics (Insights Context)</h3>
+<p>Responsabilité : calculer KPIs sans saisie manuelle.</p>
+<ul>
+<li>Dashboards direction</li>
+<li>Funnels (envoyé→qualifié→feu vert→start)</li>
+<li>Délais par étape</li>
+<li>Performance par BM/recruteur/client</li>
+<li>Efficacité des canaux</li>
+<p>Source de vérité :</p>
+<li>Event store (journal des actions)</li>
+<li>Agrégations calculées (materialized views)</li>
+</ul>
+<h3 id="210-recommandations-intelligence-recommendation-context">2.10 Recommandations &amp; Intelligence (Recommendation Context)</h3>
+<p>Responsabilité : proposer des candidats/besoins/actions basés sur l’historique.</p>
+<ul>
+<li>Reco candidats à la création d’un besoin</li>
+<li>Reco internes prioritaires avant sourcing externe</li>
+<li>Reco “client compatible”</li>
+<li>Reco next-best-action (relancer client, suggérer profil déjà qualifié)</li>
+<li>Explicabilité obligatoire (why shown)</li>
+<p>Objets/logique clés :</p>
+<li>SimilarityIndex (besoin↔besoin, besoin↔candidat)</li>
+<li>RecommendationItem (candidat, action, alerte)</li>
+<li>ExplanationFactors (raisons)</li>
+</ul>
+<h2 id="3-modle-de-donnes-logique-relations-majeures">3) Modèle de données logique (relations majeures)</h2>
+<p>Noyau</p>
+<ul>
+<li>Organisation 1—n Utilisateurs</li>
+<li>Organisation 1—n Clients</li>
+<li>Client 1—n Besoins</li>
+<li>Client 1—n InteractionsClient</li>
+<li>Client 1—n ContactsClient</li>
+<li>Besoin 1—n CandidateInNeed</li>
+<li>Candidat 1—n CandidateInNeed (multi-besoins)</li>
+<li>CandidateInNeed 1—n Messages (envois client/candidat liés au placement)</li>
+<li>Besoin 1—n Messages</li>
+<li>Besoin 1—n Diffusions</li>
+<li>CandidateInNeed 0..n Interviews</li>
+<li>Candidat 1—1 ConsentRecord (ou 1—n selon versioning)</li>
+<li>Tout objet critique 1—n AuditLog / EventLog</li>
+</ul>
+<h2 id="4-architecture-vnementielle-cl-de-ton-zro-reporting">4) Architecture événementielle (clé de ton “zéro reporting”)</h2>
+<h3 id="41-event-store-journal-de-vrit">4.1 Event Store = “journal de vérité”</h3>
+<p>Chaque action crée un événement immuable. Exemples :</p>
+<ul>
+<li>NeedCreated / NeedQualified / NeedAssigned</li>
+<li>JDUploaded / JDParsed / NeedFieldsUpdated</li>
+<li>CandidateAddedToNeed / CandidateMovedStage</li>
+<li>EmailSentToClient / EmailFailed / DraftCreated</li>
+<li>ClientFeedbackLogged / ClientGreenlight</li>
+<li>CandidateStarted</li>
+<li>ConsentRequested / ConsentGranted / ConsentDenied / ConsentExpired</li>
+<li>InteractionClientLogged</li>
+<li>InterviewCompleted / TranscriptAdded / NotesGenerated</li>
+</ul>
+<h3 id="42-utilisation-des-vnements">4.2 Utilisation des événements</h3>
+<ul>
+<li>Reporting : les dashboards lisent l’event store + agrégations</li>
+<li>Automations (n8n) : triggers sur événements + règles</li>
+<li>Reco : modèle de similarité et signaux basés sur l’historique événementiel</li>
+<li>Audit : preuve, conformité, traçabilité</li>
+</ul>
+<h2 id="5-gouvernance-permissions-logique-daccs">5) Gouvernance &amp; permissions (logique d’accès)</h2>
+<h3 id="51-rbac-abac-lger">5.1 RBAC + ABAC léger</h3>
+<ul>
+<li>RBAC : rôle principal (BM/Recruteur/Direction)</li>
+<li>ABAC : règles contextuelles (ex: accès si assigné au besoin, si owner client, etc.)</li>
+</ul>
+<h3 id="52-matrice-de-permissions-logique">5.2 Matrice de permissions (logique)</h3>
+<ul>
+<li>BM : créer/qualifier besoins, gérer interactions client, manipuler pipeline, contacter candidats, envoyer candidats au client</li>
+<li>Recruteur : sourcer, contacter candidats, publier annonces, gérer pipeline si assigné</li>
+<li>Direction : tout + paramètres org + dashboards</li>
+</ul>
+<h3 id="53-exceptions">5.3 Exceptions</h3>
+<ul>
+<li>“Interactions sensibles” : visibilité restreinte (option org)</li>
+<li>“Clients stratégiques” : accès limité à un groupe (option org)</li>
+</ul>
+<h2 id="6-orchestration-automations-n8n-logique">6) Orchestration &amp; automations (n8n) — logique</h2>
+<h3 id="61-dclencheurs-exemples">6.1 Déclencheurs (exemples)</h3>
+<ul>
+<li>CandidateMovedTo(&quot;Envoyé&quot;) → create EmailSent event, set sent_at, schedule reminder T+3 jours</li>
+<li>NoClientResponseAfter(X days) → reminder BM + option email template “relance”</li>
+<li>NeedQualified → auto-create tasks “sourcing kickoff”</li>
+<li>ConsentMissing when attaching CV → block or trigger consent email</li>
+<li>CandidateGreenlight → notify direction + update KPI funnel</li>
+<li>CandidateStarted → close need (si policy) + generate placement summary</li>
+</ul>
+<h3 id="62-sorties-exemples">6.2 Sorties (exemples)</h3>
+<ul>
+<li>notifications (email/Slack)</li>
+<li>création de tâches</li>
+<li>synchronisation (job boards / ATS / CRM si un jour)</li>
+<li>génération de rapports périodiques</li>
+</ul>
+<h2 id="7-documents-pices-jointes-logique">7) Documents &amp; pièces jointes (logique)</h2>
+<p>Types</p>
+<ul>
+<li>JD (PDF) rattachée au Besoin</li>
+<li>CV / portfolio rattaché au Candidat (si consentement et policy)</li>
+<li>transcripts rattachés à Interview</li>
+<p>Règles</p>
+<li>stockage avec métadonnées (owner, date, consent policy)</li>
+<li>attachments liés aux messages envoyés (preuve “ce qui a été partagé”)</li>
+<li>purge/anonymisation selon politiques</li>
+</ul>
+<h2 id="8-recommandations-logique-interne-sans-bote-noire">8) Recommandations (logique interne, sans boîte noire)</h2>
+<h3 id="81-entres">8.1 Entrées</h3>
+<ul>
+<li>mots clés du besoin + champs qualifiés</li>
+<li>candidats évalués (notes, interviews, outcomes)</li>
+<li>clients similaires (secteur, préférences, historique)</li>
+<li>résultats passés (feu vert/start vs rejet)</li>
+</ul>
+<h3 id="82-sorties">8.2 Sorties</h3>
+<ul>
+<li>liste de candidats recommandés (interne d’abord)</li>
+<li>raisons explicites :</li>
+<ul>
+<li>“déjà qualifié par toi”</li>
+<li>“qualifié par BM X sur besoin similaire”</li>
+<li>“déjà accepté par client similaire”</li>
+<li>“skills match + disponibilité”</li>
+</ul>
+<li>alertes :</li>
+<ul>
+<li>“déjà en discussion sur autre besoin”</li>
+<li>“déjà refusé par ce client”</li>
+</ul>
+</ul>
+<h3 id="83-gouvernance-reco">8.3 Gouvernance reco</h3>
+<ul>
+<li>respecter permissions (un BM ne voit que ce qu’il a le droit de voir)</li>
+<li>exclure données sans consentement si policy l’impose</li>
+</ul>
+<h2 id="9-flux-end-to-end-du-besoin-au-start-vue-logique">9) Flux end-to-end (du besoin au start) — vue logique</h2>
+<p>1. Besoin créé (upload JD) → parsing → champs proposés 2. Besoin qualifié (budget/date/séniorité/langue/outils) → validé 3. Assignation recruteur(s) 4. Recos internes proposées + sourcing externe si nécessaire 5. Candidats ajoutés au pipeline “Potentiels” 6. Contact candidats (log) → intéressement 7. Candidats “À envoyer” → email client depuis l’app + CV → statut “Envoyé” 8. Feedback client (interaction) → “Qualifié” → “Feu vert” 9. Start date → “Démarré” 10. Reporting automatique + clôture besoin + mémoire organisationnelle enrichie</p>
+<h2 id="10-points-de-vigilance-pour-solidifier-larchitecture">10) Points de vigilance (pour solidifier l’architecture)</h2>
+<p>1. Ne pas devenir un ATS corporate : rester centré sur le placement consultance 2. Event model propre : sans événements fiables, pas de reporting ni reco 3. Consentement : le consentement doit être “attaché” à chaque usage (email + CV + transcript) 4. Multi-plateformes : prévoir des “fallbacks” loggés si une intégration n’est pas possible 5. Transparence interne : prévoir un mode “sensible” sans casser la valeur collective</p>
+        </article>
+      </main>
+    </div>
+  </body>
+</html>
